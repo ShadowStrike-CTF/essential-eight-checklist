@@ -1,7 +1,7 @@
 # Essential Eight Compliance Checker
 # Version: 1.0.0
 # Purpose: Audit Windows system against ASD Essential Eight baseline controls
-# Author: ShadowStrike (Strategos)
+# Author: ShadowStrike
 # License: MIT
 
 param(
